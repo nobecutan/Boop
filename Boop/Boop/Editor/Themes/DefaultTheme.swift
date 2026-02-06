@@ -23,8 +23,8 @@ class DefaultTheme: SyntaxColorTheme {
         )
     }
     
-    var font: Font = NSFont(name: "SFMono-Regular", size: 15) ?? Font(name: "Menlo", size: 15)!
-    
+    var font: Font = NSFont(name: "Hasklig", size: 13) ?? NSFont(name: "SFMono-Regular", size: 13) ?? Font(name: "Menlo", size: 13)!
+
     let lineNumbersStyle: LineNumbersStyle?
     
     var backgroundColor: Color {
