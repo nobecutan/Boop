@@ -45,7 +45,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
     func application(_ sender: NSApplication, openFile filename: String) -> Bool {
             
-        let text=try? String(contentsOf: URL(fileURLWithPath: filename))
+        let text = try? String(contentsOf: URL(fileURLWithPath: filename), encoding: .utf8)
         mainViewController.setText(text ?? "Failed to load: " + filename)
         return true
     }

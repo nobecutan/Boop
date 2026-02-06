@@ -77,7 +77,6 @@ class MainViewController: NSViewController {
         let dialog = NSOpenPanel();
         
         dialog.title                   = "Choose a file";
-        dialog.showsResizeIndicator    = true;
         dialog.showsHiddenFiles        = false;
         dialog.canChooseDirectories    = false;
         dialog.canCreateDirectories    = false;
@@ -85,7 +84,7 @@ class MainViewController: NSViewController {
 
         if (dialog.runModal() == NSApplication.ModalResponse.OK) {
             if let pathUrl = dialog.url { // Pathname of the file
-                let text=try? String(contentsOf: pathUrl)
+                let text=try? String(contentsOf: pathUrl, encoding: .utf8)
                 setText(text ?? "Failed to load file '\(pathUrl.path)'.")
             }
         }
@@ -97,7 +96,6 @@ class MainViewController: NSViewController {
         let dialog = NSSavePanel();
         
         dialog.title                   = "Save content as…";
-        dialog.showsResizeIndicator    = true;
         dialog.showsHiddenFiles        = false;
         dialog.showsTagField           = false;
         dialog.canCreateDirectories    = true;
@@ -142,3 +140,4 @@ extension MainViewController: SyntaxTextViewDelegate {
     
     
 }
+
