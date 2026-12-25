@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -908,9 +908,9 @@
 /* Begin XCRemoteSwiftPackageReference section */
 		2C8BE17F249EBADC00099B73 /* XCRemoteSwiftPackageReference "savannakit" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/IvanMathy/savannakit";
+			repositoryURL = "https://github.com/Sam-Spencer/savannakit";
 			requirement = {
-				branch = main;
+				branch = feat/multilineEditing;
 				kind = branch;
 			};
 		};

@@ -1,4 +1,5 @@
 {
+  "originHash" : "93658e07d74886955e1429787299cb4b12d4013b7f33d8a96fc352fc15413648",
   "pins" : [
     {
       "identity" : "fuse-swift",
@@ -12,12 +13,12 @@
     {
       "identity" : "savannakit",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/IvanMathy/savannakit",
+      "location" : "https://github.com/Sam-Spencer/savannakit",
       "state" : {
-        "branch" : "main",
-        "revision" : "bb51ee074152a7361e7085d10723f699c79fe673"
+        "branch" : "feat/multilineEditing",
+        "revision" : "db37904870aec76408b9d64031d3e557763f65a5"
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
