@@ -1,0 +1,39 @@
+certificate (decoded only, signature and trust not verified)
+Subject               C: AT
+                      givenName: Erika
+                      surname: Musterfrau
+Issuer                C: AT
+                      givenName: Erika
+                      surname: Musterfrau
+Version               3
+Serial                4711 (0x1267)
+Valid                 2026-10-01 00:00:00 – 2026-10-02 00:00:00 UTC
+Public key            EC secp256r1
+Signature             ecdsa-with-SHA256 (1.2.840.10045.4.3.2)
+Key usage (critical)  digitalSignature, nonRepudiation
+Policies              PrimeSign Qualified Root CP (1.2.40.0.39.1.1.1.1.0.0)
+                        CPS: https://cps.example/
+                        notice: Policy Set Revision: 27
+                      QCP-n-qscd (0.4.0.194112.1.2)
+                      not suitable for identification under eIDAS Art. 24(1a)(b) (PrimeSign) (1.2.40.0.39.3.1.2)
+                        notice: Not suitable for identification.
+                      unknown PrimeSign OID (1.2.40.0.39.9.9)
+Short-term            validity assured, short-term certificate (EN 319 412-1)
+QC statements         QcCompliance: an EU qualified certificate
+                      QcSSCD: the private key is in a qualified signature/seal creation device
+                      QcRetentionPeriod: 30 years after expiry
+                      QcType: esign (electronic signature)
+                      QcPDS: https://pds.example/ (en)
+                      semantics identifier: natural person (eIDAS) (pkixQCSyntax-v2)
+DN of the signer      CN: Erika Musterfrau
+1.3.6.1.4.1.99999.1   SEQUENCE @670+20 (constructed): (3 elem)
+                        OBJECT_IDENTIFIER @672+3: 2.5.4.3|commonName|X.520 DN component
+                        UTF8String @677+10: some value
+                        INTEGER @689+1: 42
+Public key value      04:ea:65:ca:6b:44:4f:10:4e:31:6a:3e:a9:91:1a:1e:ac:55:48:14:bf:b7:f0:45:de:21:5f:3d:63:37:5b:87:
+                      8c:be:c4:54:20:4a:8e:38:7d:d5:00:8d:7d:7e:de:f7:25:28:69:fa:1d:46:be:77:05:3f:f5:54:e7:f0:6d:47:
+                      e4
+Signature value       30:46:02:21:00:a8:07:69:f3:a7:be:a4:21:5d:fd:b0:a7:4b:72:3f:3f:ae:eb:1c:10:0b:0d:6c:21:15:11:c8:
+                      f2:85:84:e0:9c:02:21:00:8d:27:91:87:8a:55:d7:10:45:2f:39:03:85:30:f3:c6:cf:ee:9f:19:50:c2:5f:02:
+                      c0:78:da:dd:63:fc:ad:51
+SHA-256               a9:35:d0:f6:ce:41:e0:4d:65:a8:4b:b0:81:4b:40:19:9a:08:40:32:c6:c9:25:2a:a3:72:32:96:ec:f0:c9:5a

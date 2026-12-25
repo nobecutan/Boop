@@ -1,23 +1,6 @@
-const fs = require("node:fs");
-const path = require("node:path");
 const { test } = require("node:test");
 const assert = require("node:assert");
-
-// Load a Boop script file and return its `main(state)` function.
-// The scripts only define `main`, so no global `state` stub is needed:
-// evaluating the source and returning `main` is sufficient.
-function loadMain(scriptName) {
-  const filePath = path.join(
-    __dirname,
-    "..",
-    "Boop",
-    "Boop",
-    "scripts",
-    scriptName
-  );
-  const code = fs.readFileSync(filePath, "utf8");
-  return new Function(code + "\nreturn main;")();
-}
+const loadMain = require("./loadMain");
 
 const decimalToHex = loadMain("DecimalToHex.js");
 const hexToDecimal = loadMain("HexToDecimal.js");

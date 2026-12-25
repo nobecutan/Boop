@@ -1,0 +1,14 @@
+certificate request (PKCS#10, decoded only, signature not verified)
+Subject               C: CH
+                      O: Müller & Söhne AG
+                      organizationIdentifier: VATCH-123456789
+                      serialNumber: 4711
+                      CN: Zoë Beispiel
+Public key            Ed25519 (1.3.101.112)
+Signature             Ed25519 (1.3.101.112)
+Subject alt. name     DNS: example.org
+Key usage (critical)  digitalSignature
+1.2.3.4               UTF8String @232+6: custom
+Public key value      ca:ea:97:3c:d0:3f:f6:1b:12:52:11:7f:98:79:df:cf:28:17:55:a9:1e:3f:c7:3f:f8:55:4d:41:07:cf:eb:11
+Signature value       9e:27:f6:4a:c8:c6:01:a5:98:82:39:3f:b6:8b:e2:8c:74:8d:3e:59:8d:59:50:27:a1:cd:62:74:5c:03:c7:6f:
+                      55:5c:73:1e:66:ba:79:a1:cb:b7:77:18:cf:40:1f:d7:a4:f1:ca:49:fc:54:4c:58:92:64:d6:d3:20:2b:d3:09

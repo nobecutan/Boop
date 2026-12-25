@@ -1,0 +1,12 @@
+certificate request (PKCS#10, decoded only, signature not verified)
+Subject           C: AT
+                  givenName: Erika
+                  surname: Musterfrau
+Public key        EC secp256r1
+Signature         ecdsa-with-SHA256 (1.2.840.10045.4.3.2)
+Public key value  04:ea:65:ca:6b:44:4f:10:4e:31:6a:3e:a9:91:1a:1e:ac:55:48:14:bf:b7:f0:45:de:21:5f:3d:63:37:5b:87:
+                  8c:be:c4:54:20:4a:8e:38:7d:d5:00:8d:7d:7e:de:f7:25:28:69:fa:1d:46:be:77:05:3f:f5:54:e7:f0:6d:47:
+                  e4
+Signature value   30:44:02:20:26:ab:69:f8:fa:2c:63:a8:74:de:6a:ba:cd:b6:38:cb:39:31:8c:88:8d:24:17:98:98:de:a1:57:
+                  ba:9c:a2:22:02:20:29:53:0c:74:bd:69:ef:5c:80:95:ea:c7:2d:b3:78:d2:c3:d5:c1:72:08:9b:5c:69:8f:1c:
+                  18:bc:15:4c:ca:ed
