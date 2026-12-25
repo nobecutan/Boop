@@ -16,7 +16,9 @@ function main(state) {
 
   for (const index in lines) {
     var text = lines[index].trim();
-    var bin = parseInt(text).toString(2).toUpperCase();
+    // BigInt keeps integers beyond MAX_SAFE_INTEGER exact
+    var number = /^[+-]?[0-9]+$/.test(text) ? BigInt(text) : parseInt(text);
+    var bin = number.toString(2).toUpperCase();
 
     if (isNaN(bin)) {
       result += text;

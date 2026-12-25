@@ -21,6 +21,8 @@ function loadMain(scriptName) {
 
 const decimalToHex = loadMain("DecimalToHex.js");
 const hexToDecimal = loadMain("HexToDecimal.js");
+const decimalToBinary = loadMain("DecimalToBinary.js");
+const binaryToDecimal = loadMain("BinaryToDecimal.js");
 
 function run(main, input) {
   const state = { text: input };
@@ -85,3 +87,29 @@ const hexToDecimalCases = [
 ];
 
 defineCases("HexToDecimal", hexToDecimal, hexToDecimalCases);
+
+// --- Decimal to Binary and back ---
+
+const largeDecimal = "120222480553230655";
+const largeBinary =
+  "110101011000111011011010110000111011001000100000100111111";
+
+const decimalToBinaryCases = [
+  ["large integer beyond MAX_SAFE_INTEGER", largeDecimal, largeBinary],
+  ["5 -> 101", "5", "101"],
+  ["-5 -> -101", "-5", "-101"],
+  ["non-numeric line passes through unchanged", "hello", "hello"],
+  ["empty line stays empty", "5\n\n2", "101\n\n10"],
+];
+
+defineCases("DecimalToBinary", decimalToBinary, decimalToBinaryCases);
+
+const binaryToDecimalCases = [
+  ["large integer beyond MAX_SAFE_INTEGER", largeBinary, largeDecimal],
+  ["101 -> 5", "101", "5"],
+  ["-101 -> -5", "-101", "-5"],
+  ["non-binary line passes through unchanged", "hello", "hello"],
+  ["empty line stays empty", "101\n\n10", "5\n\n2"],
+];
+
+defineCases("BinaryToDecimal", binaryToDecimal, binaryToDecimalCases);
