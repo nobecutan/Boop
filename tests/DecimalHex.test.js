@@ -23,6 +23,8 @@ const decimalToHex = loadMain("DecimalToHex.js");
 const hexToDecimal = loadMain("HexToDecimal.js");
 const decimalToBinary = loadMain("DecimalToBinary.js");
 const binaryToDecimal = loadMain("BinaryToDecimal.js");
+const decimalToSignedHex = loadMain("DecimalToSignedHex.js");
+const signedHexToDecimal = loadMain("SignedHexToDecimal.js");
 
 function run(main, input) {
   const state = { text: input };
@@ -113,3 +115,26 @@ const binaryToDecimalCases = [
 ];
 
 defineCases("BinaryToDecimal", binaryToDecimal, binaryToDecimalCases);
+
+// --- Two's complement, like the content of an ASN.1 INTEGER ---
+
+const signedCases = [
+  ["5", "05"],
+  ["127", "7f"],
+  ["128", "0080"],
+  ["255", "00ff"],
+  ["-1", "ff"],
+  ["-128", "80"],
+  ["-129", "ff7f"],
+  [largeDecimal, "01ab1db58764413f"],
+  ["hello", "hello"],
+];
+
+for (const [decimal, hex] of signedCases) {
+  defineCases("DecimalToSignedHex", decimalToSignedHex, [
+    [`${decimal} -> ${hex}`, decimal, hex],
+  ]);
+  defineCases("SignedHexToDecimal", signedHexToDecimal, [
+    [`${hex} -> ${decimal}`, hex, decimal],
+  ]);
+}
