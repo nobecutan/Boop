@@ -437,21 +437,22 @@ function pemToText(pem, label) {
 }
 
 function main(state) {
-    const errors = [];
-    let count = 0;
+    const count = (state.text.match(PEM_BLOCK) || []).length,
+        errors = [];
+    if (!count) {
+        state.postError('No PEM encoded certificate or CSR found');
+        return;
+    }
+    let index = 0;
     const text = state.text.replace(PEM_BLOCK, (pem, label) => {
-        count++;
+        const gap = ++index < count ? '\n\n' : ''; // set the certificates of a chain apart
         try {
-            return pemToText(pem, label);
+            return pemToText(pem, label) + gap;
         } catch (error) { // asn1js throws plain strings
             errors.push(error.message || error);
             return pem;
         }
     });
-    if (!count) {
-        state.postError('No PEM encoded certificate or CSR found');
-        return;
-    }
     if (errors.length < count)
         state.text = text;
     if (errors.length)

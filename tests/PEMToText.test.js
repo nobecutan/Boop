@@ -31,7 +31,15 @@ test("PEM to Text: replaces every block and keeps the text around it", () => {
   const state = run(`first\n${csr}between\n${csr}${key}\n`);
   assert.strictEqual(
     state.text,
-    `first\n${csrText}between\n${csrText}${key}\n`
+    `first\n${csrText.trimEnd()}\n\n\nbetween\n${csrText}${key}\n`
+  );
+});
+
+test("PEM to Text: two empty lines between the certificates of a chain", () => {
+  const root = read("root.txt");
+  assert.strictEqual(
+    run(read("qualified.pem") + read("root.pem")).text,
+    `${read("qualified.txt")}\n\n${root}`
   );
 });
 
